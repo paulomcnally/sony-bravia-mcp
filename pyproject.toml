@@ -1,0 +1,16 @@
+[project]
+name = "sony-bravia-mcp"
+version = "0.1.0"
+description = "MCP server for controlling Sony Bravia TV"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "httpx>=0.25.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.scripts]
+sony-bravia-mcp = "sony_bravia_mcp:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
